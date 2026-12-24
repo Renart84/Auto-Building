@@ -195,7 +195,7 @@ Everyday work
 Coming from 1.3
 ---------------
 
-Save a copy of your file, install the new version and click **Update All Buildings**. Walls, windows and trims carry over; the roof, the gutter and Auto-Base need a second look. See :doc:`installation`.
+Install the new version, open your file and click **Update All Buildings**. Your settings are converted, the old buildings are kept hidden, and an **Update Report** lists what to check. See :doc:`installation`.
 
 Some names changed:
 

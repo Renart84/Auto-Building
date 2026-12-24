@@ -30,15 +30,21 @@ Updating
 1. Install the new ``.zip`` the same way; it replaces the old version.
 2. In a file made with an older version, select a building and click **Update All Buildings** in the **Setup** panel (also in **Config**). Every building in the file is switched to the new node tree, with its settings.
 
-**Coming from 1.x:** the system was rebuilt, so save a copy of the file first and check each building after the update.
+Coming from 1.x
+~~~~~~~~~~~~~~~
 
-- **Walls, windows and trims** keep their collections.
-- **Roof tiles** can disappear: pick a **Roof Style** again.
-- **Gutters** can appear on the wrong edges: set **Limit to Trim**, or turn the gutter off.
-- **Auto-Base** can get taller: set **Building Height** again.
+Install 2.0 **before** opening a file made with 1.x, then click **Update All Buildings**. The settings that changed are converted, so the buildings stay close to how they looked: roof tiles, ridge, trims, profiles, parapet, gutter, vertex groups and Auto-Base heights.
+
+An **Update Report** opens at the end. It compares each building with its old version and lists what to check, for example a size that changed or pieces that disappeared.
+
+- **Show Old Versions** switches the view between the new buildings and the old ones.
+- **Delete Old Versions** removes the old ones once you are happy with the result. Until then they stay in the file, hidden.
+- **Setup › Update Report** opens the report again.
+
+Random results can differ, such as the place of a chimney or which window is picked. Change the ``Seed`` to try others.
 
 .. warning::
-   Blender 5.2 can crash while opening a file made with Auto-Building 1.3. Open it in Blender 5.1, click **Update All Buildings**, save, then open the new file in 5.2.
+   Without the 2.0 add-on, Blender 5.2 can crash while opening a file made with Auto-Building 1.3.
 
 
 Asset Browser presets
