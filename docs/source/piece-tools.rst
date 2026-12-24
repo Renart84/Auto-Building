@@ -46,8 +46,7 @@ More settings in Adjust Last Operation:
 ``Simplify Outline`` / ``Ignore Smaller Than``
   Fewer points on the outlines, and small bits skipped.
 
-.. tip::
-   For an **arched** window, check the hole in the wall. If it shows around the arch, select the front faces of the piece in Edit Mode and use **Add Boolean Shape** with the **Outline** shape.
+The hole in the wall follows the shape of the piece, for arched and round windows too.
 
 
 Piece Modeling

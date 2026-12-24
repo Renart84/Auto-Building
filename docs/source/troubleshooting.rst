@@ -35,7 +35,7 @@ The viewport is slow
 - Leave **Realize Instances** off: instances are much lighter.
 - Lower the densities (roof tiles, facade props, debris) while working.
 - Several buildings: **Setup › Fast Mode All**.
-- Big scenes: set a lower level in **Config › LOD** for buildings far away.
+- Big scenes: turn on **Config › LOD**, so buildings far from the camera get lighter.
 
 
 Trims go on the wrong edges

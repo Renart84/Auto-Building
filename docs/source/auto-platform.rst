@@ -71,7 +71,7 @@ Railing
   Bends the pieces along the line. At sharp corners the rail is cut and mitred. ``Split at Corners`` starts a new piece at every corner instead.
 
 ``Creased Edges Remove Railing`` / ``Open Stair Ends``
-  Leaves creased edges open, and the bottom of the stairs free to walk in. Open Stair Ends needs Creased Edges Remove Railing to be on.
+  Leaves creased edges open, and the bottom of the stairs free to walk in.
 
 ``Railing Posts``
   Post collection. A post stands on every corner sharper than ``Min Angle``, and along curves at ``Min Spacing``.

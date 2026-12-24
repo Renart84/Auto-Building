@@ -73,10 +73,13 @@ A built-in level of detail system, for game engines and big scenes.
   Turns the LOD system on.
 
 ``LOD Mode``
-  **LOD 0** to **LOD 3** set the level: 0 is full detail, 3 the lightest.
+  **Auto** picks the level from the distance between the building and the **scene camera**, also while rendering an animation. **LOD 0** to **LOD 3** force one level: 0 is full detail, 3 the lightest.
+
+``LOD Distance 1`` / ``2`` / ``3``
+  Distances where the building switches to the next level in Auto mode.
 
 .. note::
-   In this version **Auto** keeps full detail at any distance. Pick the level yourself for buildings far from the camera.
+   Auto needs the add-on enabled and a camera in the scene. Without a camera, buildings keep full detail.
 
 .. tip::
    For a game export, force each LOD level, export, and name the files ``_LOD0``, ``_LOD1``… for the engine. See :doc:`game-engine`.
