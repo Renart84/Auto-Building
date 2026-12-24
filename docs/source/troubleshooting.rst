@@ -4,7 +4,7 @@ Troubleshooting
 Nothing appears on my faces
 ---------------------------
 
-- **Is the right ID material assigned?** Check the face in Edit Mode: its material must be ``ID_WallA``, not ``ID_WallA.001``. Click **Config › Cleanup duplicated ID materials** to merge copies.
+- **Is the right ID material assigned?** Check the face in Edit Mode: its material must be ``ID_WallA``, not ``ID_WallA.001``. Click **Setup › Merge Duplicates** to merge copies.
 - **Is a collection set** in the matching slot (Wall A, Trim B…)? An empty slot builds nothing.
 - **Is the face big enough?** A face smaller than the part may stay empty. Lower the part size, or turn on **Auto-Subdivide** for large faces.
 - **Is the part collection empty or excluded?** Hidden objects work; a collection with no mesh doesn't.
@@ -25,7 +25,7 @@ The cutting shape needs the **exact** ``ID_Boolean`` material: select its faces 
 I appended a building and it looks broken
 -----------------------------------------
 
-Appending brings copies of the ID materials and node groups (``.001``). Click **Config › Cleanup duplicated ID materials**. If the building comes from an older version, click **Config › Update modifier** too.
+Appending brings copies of the ID materials and node groups (``.001``). Click **Setup › Merge Duplicates**. If the building comes from an older version, click **Update All Buildings** too.
 
 
 The viewport is slow
@@ -34,13 +34,23 @@ The viewport is slow
 - Turn on **Fast mode** in the Setup panel while you model.
 - Leave **Realize Instances** off: instances are much lighter.
 - Lower the densities (roof tiles, facade props, debris) while working.
-- Big scenes: use **Config › LOD**.
+- Several buildings: **Setup › Fast Mode All**.
+- Big scenes: set a lower level in **Config › LOD** for buildings far away.
 
 
 Trims go on the wrong edges
 ---------------------------
 
 Horizontal and vertical trims are told apart by the edge angle. Adjust **Trims › Settings › H/V Threshold**. To check which channel an edge belongs to, select it in Edit Mode: **Trims › Settings** shows its crease value and channel.
+
+
+An Auto Tool shows nothing
+--------------------------
+
+- **Auto-Wall**: assign ``ID_WallA`` to the faces, and pick a collection.
+- **Auto-Trim**: choose the edges in **Selection**, for example **All Edges**.
+- **Auto-Destroy**: move the cutter onto the mesh. Turn on **Boolean Visibility** to see it.
+- **Auto-Fence** on a mesh only follows loose and border edges, unless **All Edges** is on.
 
 
 The result is different after applying

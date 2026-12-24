@@ -28,21 +28,28 @@ Updating
 --------
 
 1. Install the new ``.zip`` the same way; it replaces the old version.
-2. In a file made with an older version, select a building and click **Config › Update modifier**. Every building in the file is switched to the new node tree; your settings are kept.
+2. In a file made with an older version, select a building and click **Update All Buildings** in the **Setup** panel (also in **Config**). Every building in the file is switched to the new node tree; your settings are kept.
 
-Buildings made with Auto-Building 1.x (modifier named ``GN_Auto-Building``) show an **Update** panel at the top of the tab with the same button.
+Buildings made with Auto-Building 1.x can change a little when updated: save a copy of the file first.
 
 
 Asset Browser presets
 ---------------------
 
-Ready-made buildings come in the **Auto-Building Presets** ``.blend`` file. They are marked as assets, so you can drag them into any scene.
+Ready-made buildings, their parts, and styled versions of the :doc:`auto-tools` come in the **Auto-Building Presets** ``.blend`` file. They are marked as assets, so you can drag them into any scene.
 
-1. Copy the Presets file into a folder of your choice.
-2. In **Edit › Preferences › File Paths › Asset Libraries**, click **+** and add that folder.
+1. Copy the Presets file into a folder of your choice, with everything that comes with it.
+2. Click **Setup › Preset Library** and pick that folder.
 3. In an **Asset Browser** editor, pick the new library.
+
+The catalogs on the left sort the assets: **Buildings** by style, **Parts** by kind (walls, trims, roof…), and **Structures** for platforms, fences, pipes and cables.
 
 .. image:: images/AssetBrowser.jpg
    :alt: Presets in the Asset Browser
 
 Drop a preset in the scene and edit it, or use it as a reference for your own style.
+
+.. tip::
+   To add the library by hand instead, use **Edit › Preferences › File Paths › Asset Libraries** and set its import method to **Append**. With Link or Pack, the buildings can't be edited.
+
+After dragging in several presets, click **Setup › Merge Duplicates** if it appears: the buildings then share the same parts again.

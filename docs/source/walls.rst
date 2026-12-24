@@ -11,6 +11,9 @@ There are two kinds of wall:
 .. tip::
    Each letter row has an **assign button** (the greyed letter on the left) and a **material or collection field** on the right. Click the small arrow to unfold its settings.
 
+``Hide Empty Slots``
+  At the top of the **Walls** and **Trims** panels. Only lists the letters this building uses. In Edit Mode every letter stays visible, so you can assign it.
+
 
 Base A–D
 --------

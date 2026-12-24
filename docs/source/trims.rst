@@ -3,7 +3,7 @@ Trims
 
 Trims decorate the **edges** of the building: ledges, cornices, sills, beams, corner stones… anything that runs along an edge.
 
-There are **ten Trim channels, A to J**. Each channel has a **Horizontal** and a **Vertical** part, detected automatically, so the horizontal Trim A can be completely different from the vertical Trim A.
+There are **ten Trim channels, A to J** (turn on **Hide Empty Slots** to list only the ones in use). Each channel has a **Horizontal** and a **Vertical** part, detected automatically, so the horizontal Trim A can be completely different from the vertical Trim A.
 
 
 Assigning edges
@@ -32,7 +32,7 @@ Horizontal
   - **Array Stacked** – objects placed one after the other; Spacing becomes the gap between them.
   - **Array Deformed** – objects bent to follow the edge.
   - **Edge Center** – one object in the middle of each edge.
-  - **Curve Extrude** – a profile shape swept along the edge. Uses a **Profile Object** instead of a collection (see below).
+  - **Curve Extrude** – a profile shape swept along the edge, chosen from a preset menu or your own profile object (see below).
 
 .. image:: images/features/trims_horizontal_mode.gif
    :class: feature-gif
@@ -41,21 +41,44 @@ Horizontal
 Curve Extrude
 ~~~~~~~~~~~~~
 
-In this mode the field next to **Horizontal / Vertical** no longer takes a collection: it takes a **Profile Object**, a flat curve or mesh whose outline is swept along every edge of the channel. Perfect for continuous cornices, ledges and moldings.
+In this mode a profile shape is swept along every edge of the channel. Perfect for continuous cornices, ledges, mouldings and frames.
+
+Profile presets
+^^^^^^^^^^^^^^^
+
+Click the large thumbnail next to **Profile** to open the preset menu, then pick a shape. The building updates right away.
+
+.. image:: images/features/trims_curve-extrude_presets_horizontal.png
+   :alt: Horizontal profile presets
+
+.. image:: images/features/trims_curve-extrude_presets_horizontal.gif
+   :class: feature-gif
+   :alt: Picking a horizontal profile preset
+
+- **Custom** – uses your own **Profile Object** (the field only appears with Custom).
+- **Square** – a simple box, the former *Procedural Profile*.
+- **Mouldings** – Cyma Recta, Cyma Reversa, Cove, Ovolo, Torus, Half Round, Quarter Round, Astragal, Stepped Fascia, Bullnose, Bevel, Cornice, Architrave, Chair Rail, Baseboard, L-Angle, Scotia and Sill Drip.
+
+In each thumbnail the dark strip on the left is the wall: the flat back of the profile sits against it and the shape projects outward.
+
+``Width`` / ``Height``
+  Size of Square and of every preset: **Width** is how far it projects from the wall, **Height** its vertical size.
+
+.. tip::
+   The presets are built procedurally: nothing is added to your scene, and switching presets never creates duplicate objects.
+
+Custom profile
+^^^^^^^^^^^^^^
 
 .. image:: images/curve_extrude_profile.png
    :alt: Profile object example and result
 
 - Draw the profile **flat in Top view** (XY plane): **Y+** is up, **X+** points away from the wall.
 - The **origin** of the object is the point that sits on the edge.
-- No profile at hand? Tick **Procedural Profile** to use a simple box shape, sized with Width and Height.
 
 .. image:: images/features/trims_curve-extrude_profile.gif
    :class: feature-gif
    :alt: Curve Extrude profile
-
-``Procedural Profile`` / ``Width`` / ``Height``
-  A simple box profile instead of the Profile Object, sized with Width and Height.
 
 ``Radius``
   Scales the profile.
@@ -163,7 +186,7 @@ A dedicated object on the corners, on top of the trim.
    :alt: Corner piece rotation
 
 ``Bottom Ends`` / ``Top Ends``
-  Also places pieces on the free ends of detached edges.
+  Also places pieces on the free ends of detached edges. (Vertical trims use **End Pieces** instead, see below.)
 
 
 Vertical
@@ -177,3 +200,50 @@ The vertical part has the same settings as the horizontal one (collection, rando
 .. image:: images/features/trims_vertical.gif
    :class: feature-gif
    :alt: Vertical trims
+
+Curve Extrude (vertical presets)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Vertical trims have their **own preset list**, made for building corners, posts and columns. It works exactly like the horizontal one: click the thumbnail next to **Profile** and pick a shape.
+
+.. image:: images/features/trims_curve-extrude_presets_vertical.png
+   :alt: Vertical profile presets
+
+.. image:: images/features/trims_curve-extrude_presets_vertical.gif
+   :class: feature-gif
+   :alt: Picking a vertical profile preset
+
+The thumbnails are seen **from above**: the dark square is the building, so you can see how each shape sits on the corner.
+
+- **Columns** (centred on the edge) – Round Column, Fluted Column, Octagonal Column, Chamfered Post, Reeded Column, H-Beam, Notched Pier and Quatrefoil Column. On an outside corner the building hides one quarter, so a Round Column reads as an engaged corner column.
+- **Corner pieces** (wrapping both walls) – Corner Bead, Corner Angle, Corner Chamfer, Stepped Corner and Rounded Corner. They are drawn for square (90°) corners.
+
+``Width`` / ``Height``
+  Size of the shape: **Width** runs along one wall, **Height** along the other.
+
+End Pieces
+~~~~~~~~~~
+
+On vertical trims the corner-piece panel is called **End Pieces** and has three parts, from bottom to top:
+
+.. image:: images/features/trims_vertical_end-pieces.gif
+   :class: feature-gif
+   :alt: Bottom and Top end pieces
+
+
+``Bottom Pieces``
+  An object at the **lowest end** of every vertical trim: the base of a pilaster, the plinth of a post…
+
+``Middle``
+  The regular corner pieces (see *Corner Pieces* above), on the points **between** the two ends.
+
+``Top Pieces``
+  An object at the **highest end** of every vertical trim: a capital, a post cap…
+
+Bottom and Top each have their own ``Collection``, ``Translation``, ``Rotate By`` and ``Ignore Rotation``. They work on wall corners and on free-standing posts alike.
+
+.. tip::
+   Model end pieces like a vertical profile: **Z+** up and **X+** pointing out from the wall. They then line up with the trim. With ``Ignore Rotation`` on, every piece keeps the same world orientation instead.
+
+.. note::
+   Files made with earlier versions are converted when you update the modifier: vertical corner pieces that sat on the ends become Bottom and Top pieces with the same settings.

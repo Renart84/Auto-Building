@@ -7,17 +7,17 @@ Auto-Base
 Getting started
 ---------------
 
-1. With nothing selected, click **Setup › Make Auto-Base**. A plane is created with the Auto-Base modifier: you see coloured blocks, one colour per ID material.
+1. With nothing selected, click **Setup › Create Auto-Base**. A plane is created with the Auto-Base modifier: you see coloured blocks, one colour per ID material.
 2. Give it a style: select the new plane, then (Shift+click) an existing Auto-Building, and in the building's modifier menu (**⌄** next to the Auto-Building modifier) choose **Copy to Selected**. The modifier is added **after** Auto-Base, with all the walls, trims and roofs of that building.
 
 .. image:: images/features/autobase_create.gif
    :class: feature-gif
-   :alt: Make Auto-Base, then copy an Auto-Building modifier onto it
+   :alt: Create Auto-Base, then copy an Auto-Building modifier onto it
 
 .. tip::
-   No building to copy from? Select the plane and click **Make Auto-Building**, then plug your collections in the panels as usual.
+   No building to copy from? Select the plane and click **Add Auto-Building**, then plug your collections in the panels as usual.
 
-You can also select your own flat footprint mesh and click **Make Auto-Base** on it.
+You can also select your own flat footprint mesh and click **Add Auto-Base**.
 
 
 The footprint

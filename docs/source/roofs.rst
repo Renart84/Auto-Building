@@ -29,18 +29,48 @@ A low wall around the flat roof.
    :class: feature-gif
    :alt: Parapet
 
+Profile presets
+^^^^^^^^^^^^^^^
+
+Click the thumbnail next to **Profile** to choose the shape of the top of the building.
+
+.. image:: images/features/roof_flat_parapet_presets.png
+   :alt: Parapet profile presets
+
+.. image:: images/features/roof_flat_parapet_presets.gif
+   :class: feature-gif
+   :alt: Picking a parapet preset
+
+- **Custom** – your own **Profile Object** (the field only appears with Custom). Left empty, you get the plain parapet.
+- **Square** – the plain parapet.
+- **Copings** – Flat, Weathered, Saddleback, Half-Round, Stepped and Bullnose Coping; Coping and Band; Corbelled Coping; Overhang Block.
+- **Metal** – Metal Capping and Ribbed Metal Fascia.
+- **Classical** – Classical Cornice and Double Band.
+- **Other shapes** – Round Rail, Inclined Parapet, Tapered Parapet and Chamfered Top.
+
+In each thumbnail the roof is on the left and the street on the right; the grey part is the wall and the blue part is the **capping**.
+
 ``Height`` / ``Thickness``
-  Size of the parapet.
+  Size of the parapet. Every preset follows them: caps and cornices overhang in proportion to the thickness.
 
-``Inset`` / ``Offset``
-  Moves it inward or outward from the roof border.
+``Inset``
+  Moves it in or out across the roof border.
 
-``Profile``
-  Optional curve used as the parapet profile.
+``Offset``
+  Raises or lowers it.
 
 ``Material`` / ``UV Scale``
   Material and UV size of the parapet.
 
+``Separate Cap Material`` / ``Material Cap``
+  Gives the capping (copings, metal caps, cornices, bands, rails) its own material, for example stone or metal on a brick wall. The capping uses the same UVs and UV Scale as the parapet. Off: the whole parapet uses one material.
+
+.. image:: images/features/roof_flat_parapet_cap-material.gif
+   :class: feature-gif
+   :alt: Separate cap material
+
+.. tip::
+   The presets are built procedurally: nothing is added to the scene. Buildings made with earlier versions keep their parapet exactly as it was.
 
 Slope
 -----
@@ -170,7 +200,7 @@ Edit the building and the roof follows: move a wall or extrude a part, and the r
 Gutter
 ------
 
-Gutters along the eaves, with optional downspouts down the walls.
+Gutters along the eaves, with optional downspouts down the walls. Use your own pieces, or the **Procedural** gutter.
 
 .. image:: images/features/roof_gutter.gif
    :class: feature-gif
@@ -179,8 +209,38 @@ Gutters along the eaves, with optional downspouts down the walls.
 ``Collection`` / ``Spacing`` / ``Fit`` / ``Deform``
   Gutter pieces and how they are laid along the eaves.
 
-``Trim`` / ``Z Offset`` / ``Distance``
+``Trim`` / ``Offset Z`` / ``Extend``
   Shortens the gutter at both ends, moves it up or down, and extends it past the corners.
+
+``Only Horizontals``
+  Skips the sloped sides of the roof.
+
+``Limit to Trim``
+  Only places gutters on the edges of one trim channel, for example the main roof but not the porch. **All** = every eave.
+
+Procedural gutter
+~~~~~~~~~~~~~~~~~
+
+A generated gutter, no model needed.
+
+.. image:: images/tools/gutter_procedural.gif
+   :class: feature-gif
+   :alt: Procedural gutter
+
+``Procedural``
+  Uses the generated shape instead of the collection.
+
+``Shape``
+  **Half Round** or **Box**.
+
+``Width`` / ``Depth`` / ``Thickness``
+  Size of the gutter.
+
+``Material`` / ``UV Scale``
+  Its material and texture size.
+
+Downspouts
+~~~~~~~~~~
 
 ``Downspouts``
   Pipes from the gutter down to the ground. Unfold it to set radius, elbow radius, wall gap, spacing, brackets and material.

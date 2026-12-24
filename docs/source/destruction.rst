@@ -3,6 +3,9 @@ Destruction
 
 Breaks a hole in the building with a cutter shape: broken walls, exposed structure, bricks and planks along the break, and debris piling up below. Perfect for ruins and abandoned places.
 
+.. tip::
+   For a mesh that is not an Auto-Building, use :ref:`Auto-Destroy <auto-destroy>`.
+
 ``Destruction``
   Turns destruction on.
 

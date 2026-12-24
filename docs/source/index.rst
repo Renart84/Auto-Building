@@ -28,7 +28,9 @@ Where to start
 
 - New here? Follow the :doc:`quickstart`, five minutes from a cube to a building.
 - Installing: :doc:`installation`.
-- Making your own parts: :doc:`Buildingparts`.
+- Making your own parts: :doc:`Buildingparts`, or cut them out of an image with the :doc:`piece-tools`.
+- Platforms, fences, cables, ivy and more, on any mesh: :doc:`auto-tools`.
+- Already know the add-on? See :doc:`whats-new`.
 - Sending the building to Unreal, Unity or Godot: :doc:`game-engine`.
 - Something looks wrong: :doc:`troubleshooting`.
 
@@ -43,6 +45,7 @@ Where to start
    Setup
    Buildingparts
    id-materials
+   whats-new
 
 .. toctree::
    :maxdepth: 2
@@ -59,12 +62,24 @@ Where to start
    :caption: ✨ Systems
 
    foundation
+   stairs
    supports
    facade
    pipes
    interior
    destruction
    deformation
+
+.. toctree::
+   :maxdepth: 2
+   :hidden:
+   :caption: 🧰 Tools
+
+   auto-tools
+   auto-platform
+   auto-tools-buildings
+   auto-tools-structures
+   piece-tools
 
 .. toctree::
    :maxdepth: 2

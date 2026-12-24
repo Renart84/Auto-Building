@@ -69,7 +69,7 @@ Parts that land on roofs or under the building use the other convention:
 Booleans
 --------
 
-To make a part **cut a hole** in the wall it sits on (a window, a door), model an extra closed shape with it, a simple box is enough, and give that shape the ``ID_Boolean`` material. The **Assign Boolean Faces** button of the :doc:`Setup` panel does it for you.
+To make a part **cut a hole** in the wall it sits on (a window, a door), model an extra closed shape with it, a simple box is enough, and give that shape the ``ID_Boolean`` material. The **Assign Boolean Faces** button of the :doc:`Setup` panel does it for you, and **Add Boolean Shape** in the :doc:`piece-tools` creates the shape too.
 
 .. image:: images/Boolean.jpg
    :alt: A window with its boolean box and the resulting hole

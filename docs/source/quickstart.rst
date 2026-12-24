@@ -7,13 +7,9 @@ From a cube to a building in a few minutes. You need the add-on installed (see :
 1. Create the building
 ----------------------
 
-In the **Auto-Building** tab (``N`` panel), with nothing selected, click **Setup › Make Auto-Building**. A cube appears with the modifier and all the ID material slots ready.
+In the **Auto-Building** tab (``N`` panel), with nothing selected, click **Setup › Create Auto-Building**. A cube appears with the modifier and all the ID material slots ready.
 
-.. image:: images/panel_setup.png
-   :alt: Setup panel
-   :width: 420px
-
-Already have a blockout? Select it and click the same button.
+Already have a blockout? Select it and click **Add Auto-Building**.
 
 
 2. Shape it
@@ -25,7 +21,7 @@ Enter **Edit Mode** and model the rough volume: extrude floors, add wings, cut t
 3. Prepare the parts
 --------------------
 
-Put each kind of part in its own collection: ``Windows``, ``Doors``… Model them with the **front facing +Z** and the **top facing +Y** (see :doc:`Buildingparts`).
+Put each kind of part in its own collection: ``Windows``, ``Doors``… Model them with the **front facing +Z** and the **top facing +Y** (see :doc:`Buildingparts`). Only have an image of windows and doors? :doc:`piece-tools` cuts it into parts for you.
 
 
 4. Dress the walls
@@ -57,7 +53,7 @@ Select edges (``Alt+click`` for a loop) and click a **Trim** button to run a led
 6. Roof and details
 -------------------
 
-Roofs appear by themselves on the top faces: pick a **Roof Tile** collection in the **Roof** panel. Then explore **Extra**: foundation, supports, facade props, pipes, interiors, destruction…
+Roofs appear by themselves on the top faces: pick a **Roof Tile** collection in the **Roof** panel. Then explore **Extra**: foundation, stairs, supports, facade props, pipes, interiors, destruction…
 
 .. image:: images/features/roof_slope_style.gif
    :class: feature-gif
@@ -69,6 +65,7 @@ Roofs appear by themselves on the top faces: pick a **Roof Tile** collection in 
 
 - Edit the base mesh at any time: the building follows.
 - Turn on **Fast mode** while you model a heavy building.
+- Add platforms, fences, cables or ivy around it with the :doc:`auto-tools`.
 - When it is done, see :doc:`baking` and :doc:`game-engine`.
 
 .. tip::

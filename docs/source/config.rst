@@ -11,11 +11,8 @@ Global settings of the selected building, plus maintenance tools. You rarely nee
 Tools and global switches
 -------------------------
 
-``Cleanup duplicated ID materials``
-  Merges duplicated ID materials (``ID_Boolean.001``, ``ID_WallA.002``…) and duplicated node groups back into the originals. Use it after appending or importing buildings from another file.
-
-``Update modifier``
-  Updates **every** Auto-Building modifier in the file to the version shipped with the installed add-on. Settings are kept.
+``Update All Buildings``
+  Updates **every** Auto-Building modifier in the file to the version of the installed add-on. Settings are kept. To merge duplicated parts and ID materials, use **Setup › Merge Duplicates**.
 
 ``Master Seed``
   One seed added to all the other seeds: a new random version of the whole building in one click.
@@ -24,16 +21,19 @@ Tools and global switches
   Turns every instance into real geometry. Needed before a classic **Apply** of the modifier (see :doc:`baking`). Leave it off while working: instances are much lighter.
 
 
-Output Attributes
------------------
+Attributes
+----------
 
-Names of the attributes written on the building, to use in your shaders (with an **Attribute** node) or in other modifiers.
+The vertex groups the building reads, and the attributes it writes for your shaders (with an **Attribute** node) or other modifiers. :doc:`piece-tools` can plug them into your materials for you.
 
 .. image:: images/panel_config_attributes.png
-   :alt: Output Attributes
+   :alt: Attributes
    :width: 420px
 
-``UV Map Name``
+``Input Vertex Groups``
+  The groups used by :doc:`facade` › Instancing on Vertex, :doc:`supports` and :doc:`pipes`. Pick any group of the mesh. **Add Missing Vertex Groups** creates the ones that don't exist yet.
+
+``UV Map``
   Name of the UV map generated on the walls and roofs.
 
 ``Height`` / ``Top Edge``
@@ -42,17 +42,17 @@ Names of the attributes written on the building, to use in your shaders (with an
 ``Corner Outer`` / ``Corner Inner``
   Masks of the outer and inner corners (for worn corners).
 
-``Attribute Walls Top Edges`` / ``Attribute Walls Bottom Edges``
+``Walls Top Edges`` / ``Walls Bottom Edges``
   Masks along the top and bottom edges of the walls.
-
-``Instance Vertex Group A`` / ``B``
-  Names of the vertex groups read by :doc:`facade` › Instancing on Vertex.
 
 ``Window ID``
   A random value per window instance, to vary lit windows or curtains.
 
-``Building ID Attribute`` / ``Building ID Seed``
-  A random value (0–1), stable and unique per building. Plug it in a Color Ramp to vary colours from one building to the next. Change the seed, or the Master Seed, to reshuffle it.
+``Building ID`` / ``Building ID Seed``
+  A random value (0–1), stable and unique per building. Plug it in a Color Ramp to vary colours from one building to the next. Change the seed, or the Master Seed, to reshuffle it. **Tools › Material Setup › Randomize Building IDs** does it for many buildings at once.
+
+``Distance to Cut``
+  Distance to the hole made by :doc:`destruction`.
 
 
 Material System
@@ -61,7 +61,7 @@ Material System
 The list of **ID materials** the system reads: ``ID_Boolean``, ``ID_BaseA``–``D``, ``ID_WallA``–``J``, ``ID_RoofFlat``, ``ID_RoofSlope``, ``ID_Decals`` and ``ID_None``. See :doc:`id-materials`.
 
 .. warning::
-   The faces of your building, and the boolean shapes of your parts, must use **these exact materials**. A copy such as ``ID_WallA.001`` is ignored and nothing appears. Click **Cleanup duplicated ID materials**, or pick the right material here.
+   The faces of your building, and the boolean shapes of your parts, must use **these exact materials**. A copy such as ``ID_WallA.001`` is ignored and nothing appears. Click **Setup › Merge Duplicates**, or pick the right material here.
 
 
 LOD
@@ -73,10 +73,10 @@ A built-in level of detail system, for game engines and big scenes.
   Turns the LOD system on.
 
 ``LOD Mode``
-  **Auto** switches the level with distance; **LOD 0** to **LOD 3** force one level (0 = full detail).
+  **LOD 0** to **LOD 3** set the level: 0 is full detail, 3 the lightest.
 
-``LOD Distance 1`` / ``2`` / ``3``
-  Distances where the building switches to the next level in Auto mode.
+.. note::
+   In this version **Auto** keeps full detail at any distance. Pick the level yourself for buildings far from the camera.
 
 .. tip::
    For a game export, force each LOD level, export, and name the files ``_LOD0``, ``_LOD1``… for the engine. See :doc:`game-engine`.

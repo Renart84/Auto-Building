@@ -53,7 +53,7 @@ Random
 Instancing on Vertex
 --------------------
 
-Places objects exactly on the vertices of a vertex group. Four slots, **A to D**.
+Places objects exactly on the vertices of a vertex group. Four slots, **A to D**. If a group is missing on your mesh, **Config › Attributes › Add Missing Vertex Groups** creates it.
 
 .. image:: images/features/extra_facade_vertex-instancing.gif
    :class: feature-gif

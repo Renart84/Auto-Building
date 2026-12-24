@@ -43,6 +43,8 @@ The materials must be the originals
 
 Auto-Building looks for the exact materials listed in **Config › Material System**. When you append a building from another file, Blender may create copies such as ``ID_WallA.001``: faces using a copy are ignored.
 
-Click **Config › Cleanup duplicated ID materials** to merge the copies back. See :doc:`troubleshooting`.
+Click **Setup › Merge Duplicates** to merge the copies back. The button appears when the file has copies. See :doc:`troubleshooting`.
+
+Missing a slot? **Setup › Add Missing ID Materials** adds the ones your building doesn't have yet.
 
 The real look of the building comes from the **materials set in the panels** (Base material, part materials…), not from the ID materials. Give the ID materials bright viewport colours if it helps you see the assignment in Solid mode.
