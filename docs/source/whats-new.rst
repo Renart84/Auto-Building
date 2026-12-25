@@ -135,6 +135,7 @@ Auto-Base
 ---------
 
 - **Layouts**: L, T, U and Courtyard shapes.
+- **Size Variation**: the blocks added by Count each get their own width and length.
 - **Rectilinear Grid**: squares up a rough footprint.
 - **Wall categories**: choose any Base or Wall for the ground floor, the floors, the gables and the extensions.
 - **Trims by kind of edge**: floor lines, corners, inner corners, ridge and hips each get their own channel.

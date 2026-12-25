@@ -57,6 +57,9 @@ Base
 ``Count`` / ``Layout`` / ``Spread``
   Number of blocks and how they are arranged: **Random**, or the **L-Shape**, **T-Shape**, **U-Shape** and **Courtyard** presets (they ignore Count). Spread pushes the extra blocks away from the centre.
 
+``Size Variation``
+  How much the width and length of the blocks added by **Count** differ from the original one. At 0 they are all identical.
+
 ``Height`` / ``Height Variance`` / ``Min Floors`` / ``Max Height``
   Total height of the walls, its random variation, and hard limits.
 
